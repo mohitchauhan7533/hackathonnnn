@@ -20,6 +20,10 @@
 # production
 /build
 
+# local database and upload artifacts
+dev.db
+/uploads
+
 # misc
 .DS_Store
 *.pem
